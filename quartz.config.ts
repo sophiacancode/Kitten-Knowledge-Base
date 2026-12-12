@@ -13,7 +13,7 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "en-US",
-    baseUrl: "sophiacancode.github.io/Kitten-Knowledge-Base",
+baseUrl: "sophiacancode.github.io/Kitten-Knowledge-Base",
     ignorePatterns: ["private", "_templates", ".obsidian"],
     defaultDateType: "created",
     theme: {
