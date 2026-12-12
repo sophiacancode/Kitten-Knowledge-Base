@@ -1,4 +1,11 @@
+---
+title: Sensory Stimulation\
+date: 2026-12-11
+---
+# Sensory Stimulation 
+
 Sensory enrichment gives cats things to watch, sniff, touch, and investigate. A cardboard box or a moving toy can offer something to explore without rearranging the entire room.
+
 ## Ideas to Explore
 
 - Offer a cardboard box for sniffing, rubbing, and exploring.
@@ -19,9 +26,9 @@ Watch what your cat chooses to do. Do they follow moving toys, investigate boxes
 
 ## Related Pages
 
-- [[Predatory and Interactive Play]] uses moving toys to encourage stalking and chasing.
-- [[Food and Foraging Enrichment]] gives cats opportunities to investigate and locate food.
-- [[Environmental and Vertical Space]] covers places to explore, rest, and retreat.
+- [[Predatory Play]] uses moving toys to encourage stalking and chasing.
+- [[Food Enrichment]] gives cats opportunities to investigate and locate food.
+
 
 ## Readings
 

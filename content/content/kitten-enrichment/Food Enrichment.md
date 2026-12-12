@@ -1,3 +1,9 @@
+---
+title: Food Enrichment and Foraging Activities
+date: 2026-12-11
+---
+
+# Food Enrichment and Foraging Activities
 
 Food enrichment gives cats something to search for or figure out at mealtimes. A simple puzzle or a few hidden portions can turn part of a normal meal into an activity.
 
@@ -20,11 +26,9 @@ Once your cat can retrieve the food easily, gradually make the puzzle more chall
 Use food from your cat's daily allowance rather than adding extra portions for enrichment. Set aside some of their usual food for puzzles or hiding activities.
 
 ## Related Pages
+[[Predatory Play|Predatory and Interactive Play]] 
+[[Food Enrichment]] 
 
-- [[Predatory and Interactive Play]] explores another way to give cats opportunities to practice hunting-related behaviors.
-- [[Sensory Stimulation]] looks at other activities that encourage investigation.
-- [[Environmental and Vertical Space]]
+## References
 
-## Readings
-
-- [Cats Protection: Cat food puzzles](https://www.cats.org.uk/cats-blog/feeding-enrichment-puzzles-for-your-cat)
+- [Cats Protection: Cat Food Puzzles](https://www.cats.org.uk/cats-blog/feeding-enrichment-puzzles-for-your-cat)

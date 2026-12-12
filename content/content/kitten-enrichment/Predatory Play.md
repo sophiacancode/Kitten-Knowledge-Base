@@ -1,3 +1,9 @@
+---
+title: Predatory Play
+date: 2026-12-11
+---
+# Predatory Play
+
 Predatory play lets cats practice hunting behaviors such as stalking, chasing, and pouncing. Interactive play involves a person moving a toy. A cat chasing a wand toy is doing both: practicing hunting movements and playing with someone.
 
 ## Choosing Toys
@@ -21,15 +27,15 @@ Avoid using fingers or toes as toys. This can teach cats to direct play toward p
 
 Check toys for damage and put string and wand toys away after supervised play.
 
+> [!important]
 > Make the toy the target—not your fingers or toes.
 
 ## Related Pages
 
-- [[Social Enrichment]] includes shared activities such as playing with a familiar person.
-- [[Food and Foraging Enrichment]] offers another activity built around finding and obtaining food.
-- [[Environmental and Vertical Space]]
+- [[Social Enrichment]]
+- [[Food Enrichment]] 
 
 ## Readings
 
 - [Cats Protection: Cats and play](https://www.cats.org.uk/help-and-advice/cat-behaviour/cats-and-play)
-- [Cats Protection: Bringing a new kitten home](https://www.cats.org.uk/help-and-advice/getting-a-cat/bringing-a-new-kitten-home) 
+- [Cats Protection: Bringing a new kitten home](https://www.cats.org.uk/help-and-advice/getting-a-cat/bringing-a-new-kitten-home)

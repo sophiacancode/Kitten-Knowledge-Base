@@ -1,3 +1,10 @@
+---
+title: Social Enrichment
+date: 2026-12-11
+---
+
+# Social Enrichment
+
 Social enrichment gives cats opportunities for comfortable interaction with people or other animals they get along with. With people, this might mean playing, enjoying gentle petting, or spending time nearby without being handled.
 
 ## Positive Interactions
@@ -23,8 +30,7 @@ When introducing cats, take the process gradually rather than putting them toget
 
 ## Related Pages
 
-- [[Predatory and Interactive Play]] offers a shared activity without using hands as toys.
-- [[Environmental and Vertical Space]] covers resting places and retreat options.
+- [[Predatory Play]] offers a shared activity without using hands as toys.
 - [[Sensory Stimulation]] provides activities for independent exploration.
 
 ## Readings
