@@ -65,9 +65,9 @@ Repeated attempts to urinate with little or no urine, especially in a male cat, 
 
 ## Related Categories
 
-- [[content/kitten-nutrition/index.md|Kitten Behavior]]
-- [[content/kitten-safety/index.md|Kitten Saftey]] 
-- [[content/kitten-nutrition/index.md|Kitten Nutrition]]
+- [[kitten-nutrition/index.md|Kitten Behavior]]
+- [[kitten-safety/index.md|Kitten Saftey]] 
+- [[kitten-nutrition/index.md|Kitten Nutrition]]
 
 ## References
 

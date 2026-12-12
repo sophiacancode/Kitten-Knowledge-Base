@@ -63,8 +63,8 @@ For persistent aggressive behavior, seek guidance from a qualified feline behavi
 
 ## Related Categories
 
-- [[content/kitten-nutrition/index.md|Kitten Nutrition]]
-- [[content/kitten-enrichment/index.md|Kitten Enrichment]]
+- [[kitten-nutrition/index.md|Kitten Nutrition]]
+- [[kitten-enrichment 1/index.md|Kitten Enrichment]]
 - [[Understanding Kitten Body Laguage|Understanding Kitten Body Language]]
 
 

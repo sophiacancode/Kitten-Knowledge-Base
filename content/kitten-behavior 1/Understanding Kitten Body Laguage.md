@@ -52,8 +52,8 @@ Interactive play can provide an appropriate outlet for natural behaviors. Explor
 
 ## Related Categories
 
-- [[content/kitten-nutrition/index.md|Kitten Behavior]]
-- [[content/kitten-enrichment/index.md|Kitten Enrichment]]
+- [[kitten-nutrition/index.md|Kitten Behavior]]
+- [[kitten-enrichment 1/index.md|Kitten Enrichment]]
 - [[Indoor Kitten Safety|Kitten Safety]]
 
 ## References

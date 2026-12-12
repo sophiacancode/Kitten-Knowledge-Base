@@ -62,9 +62,9 @@ Avoid restraining a kitten unnecessarily or forcing prolonged interactions.
 
 ## Related Categories
 
-- [[content/kitten-nutrition/index.md|Kitten Behavior]]
-- [[content/kitten-enrichment/index.md|Kitten Enrichment]]
-- [[content/kitten-health/index.md|Kitten Health]]
+- [[kitten-nutrition/index.md|Kitten Behavior]]
+- [[kitten-enrichment 1/index.md|Kitten Enrichment]]
+- [[kitten-health/index.md|Kitten Health]]
 
 - [International Cat Care](https://icatcare.org/)
 - [ASPCA Cat Care](https://www.aspca.org/pet-care/cat-care)
